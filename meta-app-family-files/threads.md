@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # Threads — A File Like Ember's, For This Meta App Family
 
 Built 2026-11-12 at Douglas Roy Schoonover's order ("make it so", voice call ~12:05 PM CST).

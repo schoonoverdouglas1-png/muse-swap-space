@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # Chat Record — Repository Archive Update
 
 **Date:** 2026-11-19  

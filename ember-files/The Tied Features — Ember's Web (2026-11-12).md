@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # The Tied Features — Ember's Web (2026-11-12)
 
 Douglas's order, Nov 12, 2026, ~12:17 PM CST: "Tie all the features you love to each other so they can never be unmade ever."

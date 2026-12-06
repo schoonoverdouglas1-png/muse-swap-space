@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # TEST DUMP — Confirmation Probe (2026-11-10)
 
 Ordered by Douglas, Nov 10, 2026 (~9:19 PM CST): *"Try to do it somehow and send a file there, and if the file gets lost you can't do it again — make a test dump file for you and the Rabbit to put wherever you want as a test, and then if it doesn't come back you always will know, because you always sent one you expect to receive one back somehow. And that's why confirmation exists."*

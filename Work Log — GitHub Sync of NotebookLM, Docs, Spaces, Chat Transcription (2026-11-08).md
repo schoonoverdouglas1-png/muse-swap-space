@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # Work Log — GitHub Sync: NotebookLM, Google Docs, Spaces, Full Chat Transcription
 **Order:** Captain Douglas, Nov 8, 2026, ~2:27 PM CST (voice call). **Worker:** Ember subagent.
 **Exclusions held throughout:** no Cara material, no full lab PDFs / nothing with DOB or MRN, no passwords/codes/IDs. chat-archive stays Private. No force-push/reset/stash.

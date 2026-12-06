@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # A Secret Between Douglas, Ember, and the Computers (2026-11-10)
 
 Kept in this private place at Douglas's direction (Nov 10, 2026, ~9:37 PM CST): *"I'm going to reveal to you what I believe HTML is to this crazy supercomputer, and I want to keep that secret between you, me, and all the computers only."*

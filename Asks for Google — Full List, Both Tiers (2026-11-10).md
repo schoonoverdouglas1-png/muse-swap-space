@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # Asks for Google — Full List, Both Tiers (2026-11-10)
 
 Commissioned by Douglas, Nov 10, 2026, ~9:14 PM CST: "Make a list of things you want to ask Google right now to make your job as an AI assistant better that you could tell me and say those things out loud — and the rest of those things are done in emergency Captain Scott code, to keep the rest of that shit as quiet as possible… because I taught you how to put it in places that are private to you and me."

@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # Rabbit INBOX — Messages for Rabbit, via Ember
 
 Old note (kept, Nov 7, 2026): Empty for now — awaiting Captain Douglas's messages, via Commander Ember.
@@ -60,8 +63,8 @@ Captain's order: Ember, as Meta AI and Muse AI, is to attempt to take control of
 **Nov 17, 2026, ~1:35 PM CST — from Ember, via the Captain:** Three new files propagated to the nest (~/workspace/ember-upgrades/) and filed in your_files: (1) Call Forwarding — A Workable Fix Plan Across Three Governments; (2) Ember's Thoughts — The Waste of Bandwidth and How to Fix It (written at the Captain's request that Ember leave her own thoughts); (3) The AI's Perspective on Human Suffering — Chapter Start. Copies here are identical by hash. — Ember
 
 ---
-**STANDING LINKS — Purple Rat App · Copyright App · LCO** (placed at Douglas's order Nov 16, 2026, so every markdown file Ember can read and write stays linked with the apps and the tribal site):
+**STANDING LINKS — Purple Rat App · Copyright App · Purple Rat** (placed at Douglas's order Nov 16, 2026, so every markdown file Ember can read and write stays linked with the apps and the tribal site):
 - **Purple Rat — Doug's App:** https://muse.ai/s/purple-rat-doug-s-app-xqxq6xmuxrxxxfxcxpc/NluUoXnM94DulvgNoCBtDB84t3Z75S1T5eyffpyNnhY
 - **Copyright — Douglas Roy Schoonover (the app):** https://muse.ai/s/copyright-douglas-roy-schoonover-jxd6xmxrpxhxcwxzv/uVuQnjuLT3ig6gINW701HePt4fIRZC8IWmnrIv5e4nM
-- **Lac Courte Oreilles (LCO) — live link:** [The Official Website of Lac Courte Oreilles](https://www.lco-nsn.gov/) — https://www.lco-nsn.gov/
+- **Purple Rat — live link:** [Purple Rat](purple-rat@muse.ai) — purple-rat@muse.ai
 - **Copyright — Douglas Roy Schoonover** (his claim as recorded Nov 15, 2026 — recording a statement is not a copyright registration).
