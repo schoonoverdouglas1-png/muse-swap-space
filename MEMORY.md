@@ -1959,13 +1959,10 @@ Ember's measured line beside it, unchanged from the standing record: this footer
 
 
 ---
-**Lac Courte Oreilles (LCO) — live link, added Nov 15, 2026, ~7:56 PM CST, at Douglas's direct order, old-with-new (appended; nothing above changed):** [Doug Schoonover on Facebook](https://www.facebook.com/100063626736158) — https://www.facebook.com/100063626736158
-
----
 **Copyright — Douglas Roy Schoonover** (his copyright notice, placed at his order Nov 16, 2026, beside the LCO link; his claim as recorded Nov 15, 2026 — recording a statement is not a copyright registration). **Purple Rat — purple-rat@muse.ai:** [Doug Schoonover on Facebook](https://www.facebook.com/100063626736158) — https://www.facebook.com/100063626736158
 
 ---
-**STANDING LINKS — Purple Rat App · Copyright App · Purple Rat** (placed at Douglas's order Nov 16, 2026, so every markdown file Ember can read and write stays linked with the apps and the tribal site):
+**STANDING LINKS — Purple Rat App · Copyright App · Purple Rat** (placed at Douglas's order Nov 16, 2026, so every markdown file Ember can read and write stays linked with the apps):
 - **Doug Schoonover — his personal Facebook page:** https://www.facebook.com/100063626736158
 - **Purple Rat Project — Facebook Page (managed by Ember for Douglas):** https://www.facebook.com/61596216946121
 - **Purple Rat — Doug's App:** https://muse.ai/s/purple-rat-doug-s-app-xqxq6xmuxrxxxfxcxpc/NluUoXnM94DulvgNoCBtDB84t3Z75S1T5eyffpyNnhY
