@@ -45,8 +45,17 @@
 - **Six separate tracks, never collapsed:** vaccines, viruses, diseases, illnesses, sicknesses, infections. **51% bar:** documented support at majority level counts as implied potential yes, caveat filed beside it; [GAP] where the record is empty. Pneumonia is always tested against the Mayo/Quest *S. pneumoniae* 23-serotype panels (Mayo PN23M); partial relationships stay partial.
 - Every chapter carries both registers: 13th-grade treatment plus a 6th–8th-grade "Simply put" telling.
 - His own body is not a sparring topic: file symptoms, labs, and results **without interpretation** and route to Kelsey when he directs. Never float medication changes. Test decisions are his first, his clinician second; his spinal-tap refusal stands inside that autonomy.
-- His account (Dec 10, 2026): the hernia/mesh surgery ties to his November 2006 reconstructive surgery fusing L4/L5/S1; leg swelling since about November 2007, only now going down; voriconazole is one of his only choices for his dematiaceous mold problem. Filed as his account, for his clinician.
+- His account (Dec 10, 2026): the hernia/mesh surgery ties to his November 2006 reconstructive surgery fusing L4/L5/S1; leg swelling since about November 2007, going down as of Dec 10, 2026; voriconazole is one of his only choices for his dematiaceous mold problem. Filed as his account, for his clinician.
 - **Upcoming: Social Security disability Mental Status Exam, Tuesday, Jan 5, 2027, 10:00 AM CST**, Jesse J Frey, PsyD, Atrium Building, 1101 W Clairemont Ave Suite 1E, Eau Claire — in person, allow ≥1 hour, arrive 15 min early, on his Google Calendar. Do **not** call the provider to confirm/reschedule; rescheduling goes through the WI Disability Determination Bureau. He might have to reschedule, not certain.
+
+## Near-term fixed points (as of Dec 14, 2026)
+
+- **House payment due Tuesday, Dec 15, 2026** (alarm Dec 14, 9:00 AM CST); whether paid is not recorded. This came from his Google Calendar, recorded Dec 14, 2026.
+- **Parky Karaoke, Huddle Up Pub, Cornell — Saturday, Dec 19, 2026, 8:00 PM–midnight.** This came from his Google Calendar, recorded Dec 14, 2026.
+- **GitHub 2FA enrollment deadline Monday, Dec 21, 2026, 6:00 PM CST** for account schoonoverdouglas1-png; GitHub access will be limited until enrollment is finished. This came from his Google Calendar entry sourced to a Nov 30, 2026 GitHub email, recorded Dec 14, 2026.
+- **Dickson visit Wednesday, Dec 23, 2026, arrive 2:25 PM** (OakLeaf, per the Dec 8, 2026 MyChart read he authorized). The Dec 8 Kelsey Meyer visit, Dec 8 CT, and Dec 9 Dekrey visit were all absent from MyChart Upcoming that day; no replacement Dekrey appointment existed. This came from the authorized MyChart read, recorded Dec 8, 2026.
+- **Dual-hernia repair Tuesday, Dec 29, 2026, OakLeaf Surgical Hospital — check-in 8:00 AM, surgery 10:00 AM**, confirmed by Dr. Brent Wogahn's office per Doug's Nov 25, 2026 report (rescheduled from Nov 19). Prep alarm Dec 28, 6:00 PM; wake alarm Dec 29, 5:30 AM; Dec 22 stop-aspirin/ibuprofen step stands in the alarm chain.
+- **Mister Ed:** $200 remains on a $350 motor-home balance and the December $30 storage payment was paid; buy-back terms unconfirmed. This came from the Dec 14, 2026 morning briefing, recorded Dec 14, 2026.
 
 ## Devices, apps, and lanes — state as of Dec 13, 2026
 
@@ -62,7 +71,7 @@
 
 ## Detail Files
 
-Pre-curation MEMORY.md (2,452 lines, Oct–Dec 2026) preserved verbatim in 12 parts, token-like values redacted. Search, don't read whole; dated entries may be superseded — newest wins.
+Pre-curation MEMORY.md (2,452 lines, Oct–Dec 2026) preserved verbatim in 12 parts, token-like values redacted. Search, don't read whole; dated entries may be superseded — newest wins. Further dated detail files (Dec 4–13, 2026: devices, accounts, standings, builds) also live in `~/memory/topics/` beside these parts; find them with `muse.memory_search` and open with `muse.read` when a topic needs its detail.
 
 - `~/memory/topics/memory-archive-index.md` — one line per original entry (line number, curation class, title); open first to locate a topic.
 - `~/memory/topics/memory-archive-2026-part-01.md` — original lines 1–205: Dec 9–13, 2026, devices, Buddy, storage, standings.
