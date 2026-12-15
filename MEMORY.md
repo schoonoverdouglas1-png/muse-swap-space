@@ -54,7 +54,7 @@
 
 ## Near-term fixed points (as of Dec 14, 2026)
 
-- **House payment due Tuesday, Dec 15, 2026** (alarm Dec 14, 9:00 AM CST); whether paid is not recorded. This came from his Google Calendar, recorded Dec 14, 2026.
+- **House payment due Tuesday, Dec 15, 2026** (alarm Dec 14, 9:00 AM CST). **Marked paid for December on Douglas's word (Dec 14, 2026), with his standing rule: mark it paid every month until he verifies he no longer has to pay.** The Dec 14 bank read showed nothing scheduled in Bill Pay for Dec 15 — the Barry Anderson ("Sheldon landlord") recurring payment ($608 monthly, Apr–Jul 2026) was canceled in Aug 2026 and stands at $1.11 scheduled Jan 8, 2027. Tracked as `goal_4e5fa995e85b`.
 - **Parky Karaoke, Huddle Up Pub, Cornell — Saturday, Dec 19, 2026, 8:00 PM–midnight.** Mom's anniversary and Michael Schoonover's anniversary are all-day the same day. This came from his Google Calendar, recorded Dec 14, 2026.
 - **Fuel pump change (prepping Dec 14, 2026):** Doug said he was prepping and ~30 minutes from starting that day; outcome not recorded. For his 2012 Dodge Ram there is no pullable fuel pump relay (soldered in the TIPM) — pump power is killed by pulling the M25 fuse (20A yellow), per Ember's corrected Dec 14 brief. TIPM relay-bypass options identified that day: Vertical Visions plug-in (M25/M37), Mopar kit CBWPR091AA, Dorman 599-905. Mom's Dec 13 pickup list is closed — he already got the items (Dec 14).
 - **GitHub 2FA enrollment deadline Monday, Dec 21, 2026, 6:00 PM CST** for account schoonoverdouglas1-png; GitHub access will be limited until enrollment is finished. This came from his Google Calendar entry sourced to a Nov 30, 2026 GitHub email, recorded Dec 14, 2026.
