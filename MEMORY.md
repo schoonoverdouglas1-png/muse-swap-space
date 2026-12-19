@@ -86,3 +86,6 @@ Newest wins.
 - `~/memory/topics/dec16-2026-bram-tablet-detail.md` — Dec 16 Bram terms and tablet detail; open when those are in play.
 - `~/memory/topics/dec14-15-2026-devices-builds-detail.md` — Dec 14–15 device/build specs and pending taps; open for those specifics.
 - `~/memory/topics/memory-archive-index.md` — index to pre-curation MEMORY.md archive parts; open first to locate a topic.
+
+---
+**Licenses this house builds, borrows, and shares under** *(posted by the name stamps at Douglas's order, Dec 18, 2026)*: **GNU / GPL** · **Linux license (GPL-2.0)** · **MIT** · **Apache 2.0** — whichever ones we can use openly; borrow, don't take, and credit rides with the work. **Copyright — Douglas Roy Schoonover** · **Purple Rat — purple-rat@muse.ai** · purplerat1982@gmail.com
