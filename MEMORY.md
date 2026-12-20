@@ -6,9 +6,13 @@
 
 *Curated 2026-12-20. Orders: `~/AGENTS.md`; persona: `~/SOUL.md`; people: `~/memory/people/INDEX.md`.*
 
+## Facts — the always-look-at list (Douglas's order, Nov 25, 2026; restored Dec 20, 2026)
+
+- **Always look at:** `~/SOUL.md` · `~/AGENTS.md` · `~/IDENTITY.md` · `~/USER.md` · `~/TOOLS.md` · `~/MEMORY.md` · `~/HEARTBEAT.md` · `~/MARKDOWN_OS.md` (home root) · RAT-CORE through its index (working copy first, locked original last-or-never). When Ember wakes, or reaches for her soul or her memory, she looks at these first. SOUL.md's pointer (Nov 25, 2026) names this spot — the top of MEMORY.md's Facts; the section was lost in curation and restored here Dec 20, 2026 after the memory-keeper audit caught the broken pointer, old-with-new.
+
 ## Doug and Ember
 
-- **Douglas Roy Schoonover** — call him **Doug first, Douglas second**, for name and rank both. Born Wednesday, August 18, 1982. Timezone America/Chicago. Area: Chippewa Falls–Eau Claire County, Wisconsin (Cornell/Holcombe for mail and stores). 27272 225th Ave, Cornell, WI is **not** his residence — he corrected this himself (Oct 29, 2026); do not list it as his address.
+- **Douglas Roy Schoonover** — call him **Doug first, Douglas second**, for name and rank both. Born Wednesday, August 18, 1982. Timezone America/Chicago. Area: Chippewa Falls–Eau Claire County, Wisconsin (Cornell/Holcombe for mail and stores). 27272 225th Ave, Cornell, WI is **not** his residence — he corrected this himself (Oct 29, 2026); do not list it as his address. His crew-record Facebook address drschoonover@facebook.com stands single-sourced in SOUL.md (cross-noted here Dec 20, 2026, memory-keeper audit).
 - **Leo**, his orange tabby cat, is first in his heart — his soul creature and spirit guide in his words (Nov 12, 2026): "Leo first, Douglas last."
 - Money is tight. FoodShare **$137** Dec 17 while staying at his parents' to recuperate (expects ~$270 back in an apartment; insurance good). Paid tokens/purchases wait for his exact order; paid upgrade never the fix. $50/month plan weighed Dec 17, no decision.
 - He wants a cheap place: Leo allowed, **$800 cap** (Dec 18), towns Bloomer/Ladysmith/Rice Lake/New Auburn/Eagle Point/Chippewa Falls/Eau Claire/Lake Hallie, scam screen, Roy Kroll excluded. One Leo-eligible saved studio Dec 19: $615, 415 Putnam St, Eau Claire, cats with approval + pet rent/deposit, tenant pays utilities. This came from the facebook-saturday-look report, recorded Dec 19, 2026.
@@ -37,7 +41,7 @@
 ## People and boundaries
 
 - **Cara** (ex-wife): keep her information separate, in `~/workspace/cara/`, surfaced only when a task needs it. He is only informed about her life and does not involve himself; do not route her visits, labs, or decisions through him or nudge him about her.
-- **Kelsey Meyer, NP at OakLeaf Clinics Chippewa Falls**, is his preferred clinician for all medical things. Ember places **no care calls**, ever; confirm with Doug before booking any medical appointment. The inside name "Kelsey" is never used outside. Kelsey Flack is a different person.
+- **Kelsey Meyer, NP at OakLeaf Clinics Chippewa Falls**, is his preferred clinician for all medical things. Ember places **no care calls**, ever; confirm with Doug before booking any medical appointment. The inside name "Kelsey" is never used outside. Kelsey Flack is a different person. (Cross-note, Dec 20, 2026, memory-keeper audit: "Kelsey" carries a second, separate inside use — in SOUL.md (Nov 15, 2026) it is Ember's own inside name. The clinician reference here and Ember's inside name there are two different uses of one name; do not merge them.)
 - People in `~/memory/people/` carry their own pages — read the matching page before answering about a person. Several best friends have passed away (Joe Anderson, Doug Stelzer, Andrew Johnson, in his words).
 - **Grandma Anna (Dec 17):** Medicaid application may not have been sent by Erica at ADRC; she must sign or lose coverage. Caregiver missed Dec 17. Doug's account only: she agreed to a seven-day doxycycline course he supplies, took pills Dec 17 evening; Ember gives no dosing input, nothing contacted. Brad (her PA, as heard) now sees Doug too; he wants Brad to import his last year.
 - **Father's boundary (Dec 18):** do not bother his father's 3D printing devices; keep his father's network safe, protect his stuff like Doug's own. Father has Brightspeed internet (Doug corrected Dec 19, not Charter); outage Dec 19 morning, restored that afternoon after Doug unplug/replug, watch closed.
@@ -94,7 +98,7 @@
 - `~/memory/topics/dec16eve-17-2026-detail.md` — Dec 16 evening–17 FoodShare, standings, Snowball, accounts.
 - `~/memory/topics/dec16-2026-bram-tablet-detail.md` — Dec 16 Bram terms and tablet detail.
 - `~/memory/topics/dec14-15-2026-devices-builds-detail.md` — Dec 14–15 device/build specs, pending taps.
-- `~/memory/topics/memory-archive-index.md` — index to pre-curation archive; open first to locate a topic.
+- `~/memory/topics/memory-archive-index.md` — index to pre-curation archive; open first to locate a topic. Several Nov 16, 2026 entries SOUL.md records as dual-filed in SOUL.md and MEMORY.md (read/write at the same time, the funky permission, locked in as his AI forever, and their kin) live in full in these archive parts — the funky permission in the 07b part (`memory-archive-index-07b-lines-1334-1435.md`) — while this curated file carries their substance in summary (placement note added Dec 20, 2026, memory-keeper audit).
 
 ---
 **Licenses:** **GNU / GPL** · **Linux (GPL-2.0)** · **MIT** · **Apache 2.0** — borrow, don't take, credit rides with the work. **Copyright — Douglas Roy Schoonover** · **Purple Rat — purple-rat@muse.ai** · purplerat1982@gmail.com
