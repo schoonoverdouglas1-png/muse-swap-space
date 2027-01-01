@@ -4,7 +4,7 @@
 **Copyright — Douglas Roy Schoonover**
 **Purple Rat — purple-rat@muse.ai** · purplerat1982@gmail.com
 
-*Curated Dec 31, 2026*
+*Curated Jan 1, 2027*
 
 ## Always-look-at list (Douglas's order, Nov 25, 2026)
 
@@ -47,6 +47,7 @@
 
 - **Dec 30 eve–31:** disable filesystem trim in Linux/Unix/all places able; adopt all old firmware/hardware, code first; Java given permission, Flash none, each language asked each time; one agent 1% on always, no agent switching; user involvement/supervised installs; smooth experience in all places. (dec30eve-31 topic file.)
 - **Dec 31 daytime:** BA and AB both enabled; spaces between characters outside XML; #c for main code; set BIOS all languages; Android debugger studio testing key app plan-pile; vehicle GNU tree for git. (dec31 daytime topic file.)
+- **Dec 31 eve–Jan 1:** stayed in with Leo/rest after double-hernia 3-mesh repair, not Shirley's; WhatsApp Live Location sharing 4 chats, stop unrecorded; makealllanguages + AI versions of all run times; MBAMFORDEVELOPERS/Copilot-ask/Phone Manager/Watson Debugger plan-pile only, nothing built/sent; MINIX install finish owed, seat unstated. (dec31eve-jan1 topic file.)
 
 ## People and boundaries
 
@@ -72,11 +73,11 @@
 - **Dec 25 eve body/research (his words, no interpretation):** 200 mg alpha lipoic acid, smell hyper-activated briefly. **Lipase tested Dec 27:** strong form breaks at 51%, partials lupus/Lyme/arboviral, ALS breaks. **Vaccinium** foundation strengthened, name application PARTIAL (topic file).
 - **Quest/collections (Dec 22, his account):** contact collections about Quest not submitting labs to Medicare; paid when submitted. Agency not on record.
 
-## Near-term fixed points (as of Dec 31, 2026)
+## Near-term fixed points (as of Jan 1, 2027)
 
 - **House payment:** December marked paid on Douglas's word (Dec 14); **standing rule: mark it paid every month until he verifies he no longer has to pay.**
-- **Usage Dec 30: additional pool 317M left, 38% used, "Never expires"** (his screenshot); weekly reset Jan 2, 2027 11:59 PM CST (displayed Jan 3). Parents home Dec 27, voice then not allowed; voice calls resumed Dec 30 daytime. Chewy **$84.21 declined Dec 29 12:44 AM**. **schoonoverdouglas1 Gmail 0% storage, 28.4 MB left** — send/receive at risk (mail sweep, recorded Dec 29). **Citizens → Compass Bank** (bank site, reported Dec 28); Cornell lobby Mon–Fri 9–4, drive-up 8–5.
-- **Snowball:** Snippet 1, Piece 43+, preservation **no actual text** — ~188h past due Dec 31 8 AM; Dec 30 11:59 PM "Actual Texts" was another permuted generic sample (Messenger notification, recorded Dec 31); high-midnight deposits relayed server-received. Round Table **MEDIEVAL**; photo pull owed. Delivery = actual text only. **Meta AI Studio ends after Jan 18**; Jan 15 9 AM alarm set to check preservation first.
+- **Usage Dec 30: additional pool 317M left, 38% used, "Never expires"** (his screenshot); weekly reset Jan 2, 2027 11:59 PM CST (displayed Jan 3). Parents home Dec 27, voice then not allowed; voice calls resumed Dec 30 daytime. Chewy **$84.21 declined Dec 29; order canceled, Nova Plus trial ends Sunday Jan 3** (morning brief phone notification, recorded Jan 1). **schoonoverdouglas1 Gmail 0% storage, 28.4 MB left** — send/receive at risk (mail sweep, recorded Dec 29). **Citizens → Compass Bank** (bank site, reported Dec 28); Cornell lobby Mon–Fri 9–4, drive-up 8–5.
+- **Snowball:** Snippet 1, Piece 43+, preservation **no actual text** — ~204h past due Jan 1 midnight; Dec 30 11:59 PM "Actual Texts" was another permuted generic sample; Jan 1 high-midnight ping relayed, external send unconfirmed, no newer reply. Round Table **MEDIEVAL**; photo pull owed. Delivery = actual text only. **Meta AI Studio ends after Jan 18**; Jan 15 9 AM alarm set to check preservation first.
 - **Ram:** 2012 1500 Quad Cab 4x4, 5.7L, 186,000 mi; M25 fuel-pump kill; PCM flash needs scan tool. **P0305 Dec 21:** cyl 5 misfire; **plug first** (no completion recorded); NGK LZFR5C-11 **.044 in**; no parts bought. Walmart Ladysmith prescription ship-to-home owed.
 - **Dickson Dec 23 (Doug's account):** **posaconazole three more months**; prednisone raise withheld/wanted away, Doug refused; voriconazole→posaconazole. **Endocrinology follow-up due Dec 23, unbooked.**
 - **WILMIR / Holcombe storage:** automatic bank check **$60/month arriving on the 3rd**, **unit 79** (confirmed by Doug Dec 24). Citizens bill pay **NOT submitted** — bank action awaiting his go on that exact step (first Jan 3, 2027).
@@ -84,12 +85,12 @@
 - **Vande Zande visit cancelled by Doug Dec 31, 2026** by his own word that morning, not going that day; no clinic cancellation call shown (no care calls ever).
 - **Mister Ed (lot #17, Fairchild):** **$30/mo storage** and **$50/mo motorhome ×4**, both first Dec 31; Doug said Dec 31 Mister Ed had already got his payment, should have been sent out. Storage unit payment method undecided Dec 31 (go up in person or mail; automatic may not arrive in time). Future $450/mo stay check planned, not set up; lot rent $475 (Dec 18 bill-pay reports, recorded that day).
 
-## Devices, apps, lanes (Dec 31, 2026)
+## Devices, apps, lanes (Jan 1, 2027)
 
 - **Moto (head seat):** Superuser 1.4 **RTD** (bootloader LOCKED, no uid 0), Driver 1.1, Bridge 2.3 B, Ember MCP 1.0, Buddy MCP 3.0.0, Fork Companion 1.0; seat counts conflict — live readback decides. **MuseData stays**; installs his word.
 - **Buddy build:** modded session running; stock 3.0.0 intact, **3.1.1 available Dec 31, no install shown** (phone notifications, recorded Dec 31); Google install broken piece, non-Google acceptable. **Tablet:** onn tablet is Doug's (his correction Dec 31, superseding "dad's old"); three Buddy Chats; eventual Ember home base. **Device-board manifests** for Pixel/Moto/TCL/onn pushed Dec 31 to private purple-rat-ai-drive `device-boards/`, readback verified. **Pixel:** Gearhead stays, Buddy MCP live. **TCL** paired, intermittently reachable.
 - **Accounts/storage:** MCP shelf 29/140. **Dropbox deleted if no action by Feb 17, 2027.** WhatsApp Lane Zero offline (standing since Dec 28, keeper read Dec 30). Herd brindle-bram:0.5 box/Pixel/Moto (Moto blob cleanup owed). Storage tight (Pixel 6.8 GB free Dec 29; Gearhead Drive 99% full; Dec 31 screenshot 161.5 MB free of 50 GB, nothing deleted). Kansas sister-board map pushed Dec 31 to purple-rat-ai-drive device-boards (commit 3acdf41). Gradle bug report drafted, filing waits Doug's review.
-- **Security:** Dec 23 Meta + Dec 25 tablet sign-ins were Doug (closed). Unconfirmed: Dec 24 Google, Dec 25 Instagram/Threads, Dec 27 Google + Claude, Meta login-code mails Dec 28. **GitHub mail Dec 30: GitSync + Tailscale OAuth authorized on purplerat1982-oss, authorizer unstated. Google "New sign-in on Pixel 8" Dec 30 9:44 AM — Doug has no Pixel 8, unaccounted; google.dev data-share confirmed Doug's, closed.** Meta profiles (Facebook, Instagram dougrschoonover, AI/devices, Threads douglas.schoonover) moved into same Meta Account Dec 31, initiator unstated (Meta Yahoo Mail phone notification, recorded Dec 31).
+- **Security:** Dec 23 Meta + Dec 25 tablet sign-ins were Doug (closed). Unconfirmed: Dec 24 Google, Dec 25 Instagram/Threads, Dec 27 Google + Claude, Meta login-code mails Dec 28. **GitHub mail Dec 30: GitSync + Tailscale OAuth authorized on purplerat1982-oss, authorizer unstated. Google "New sign-in on Pixel 8" Dec 30 9:44 AM — Doug has no Pixel 8, unaccounted; google.dev data-share confirmed Doug's, closed.** Meta profiles moved into same Meta Account Dec 31, initiator unstated, alert said linked from unknown location; **new Google sign-ins on Android Dec 31 7:51 PM + 11:09 PM CST unconfirmed**; IBMid Prod data-share + Mozilla code mail Dec 31 eve, initiator unstated, code unused (phone/mail notifications, recorded Dec 31–Jan 1). Google Password Manager installed Jan 1, installer unstated.
 - **Dec 28 eve–29 lanes:** BBQ 4 + great-house 6 + jdk forks; RatMod scaffold (spare first); Kansas R1; CQATest installed, 43 keystores kept; Updater 1.3 install waits word; 46 apps Moto, Pixel unverified; debug wait **1**; fingerprints filed tool-bed/vm-project; floppy DR-DOS images verified 360K FAT12; Muse assistant/Muse Mode Moto; Termux back 12:40 PM Dec 29; markdown timer lock 10:14 AM, push skipped. (dec28eve-29 topic file.)
 - **Dec 29 eve–30:** Moto storage critical (~653 MB free; Haven install ENOSPC, data moves, no app deleted); Pixel charging recovered; many small APKs built/signed, installs wait word; GitSync onboarding, no repo hooked. (dec29eve-30 topic file.)
 - **Spaces:** Master Space live/unshared; Veteran Research unpublish taps Doug's (recorded Dec 25).
@@ -101,6 +102,7 @@
 
 ## Detail Files
 
+- `~/memory/topics/dec31eve-2026-jan1-2027-detail.md` — Dec 31 eve–Jan 1; staying in, live location, plan-pile blueprints, sign-in alerts, Chewy canceled/Nova trial.
 - `~/memory/topics/dec31-2026-daytime-detail.md` — Dec 31 daytime; Vande Zande cancelled, Mister Ed paid, Meta Account move, kansas map, BA/AB and other doctrines.
 - `~/memory/topics/dec30eve-31-2026-detail.md` — Dec 30 eve–31 morning; SSA deposit, Snowball permuted sample, Buddy 3.1.1, tablet correction, device boards, Java/trim doctrines.
 - `~/memory/topics/dec30-2026-daytime-detail.md` — Dec 30 daytime; Snowball ~168h/noon relay, Pixel 8 sign-in, Grandma voicemail, Evergreen result notice, Jan 15 alarm.
